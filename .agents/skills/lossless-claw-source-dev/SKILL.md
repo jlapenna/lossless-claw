@@ -14,10 +14,9 @@ those contracts rather than creating a separate option authority.
 For code changes, use the existing package-scoped test/typecheck/build scripts
 and focused tests at the changed boundary. `npm run release:verify` owns the
 full release gate and is not a request to publish. Documentation maintenance
-checks links, frontmatter and source consistency. Answer the Changeset question
-in every PR: this internal maintainer-context change requires no npm release
-note or compatibility/version bump. A future user-visible or compatibility
-change follows the root guide's Changesets and declaration-sync rules.
+checks links, frontmatter and source consistency. For every PR, use AGENTS.md
+and RELEASING.md to decide whether a Changeset is needed. For compatibility
+changes, also follow the declaration-sync rules in AGENTS.md.
 
 Lossless preservation is an invariant: automatic repair or compaction never
 grants deletion of user data. A source test does not prove a gateway loaded the
